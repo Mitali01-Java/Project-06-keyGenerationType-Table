@@ -29,4 +29,3 @@ public class StudentTable {
     private String sname;
     private Integer age;
 }
-//Tabl3
