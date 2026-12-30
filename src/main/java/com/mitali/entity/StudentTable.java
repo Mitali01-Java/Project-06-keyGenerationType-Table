@@ -29,3 +29,4 @@ public class StudentTable {
     private String sname;
     private Integer age;
 }
+//keygenerationType
